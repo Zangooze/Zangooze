@@ -1,9 +1,8 @@
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://files.catbox.moe/ndf29c.png" width="300">
-  <img src="https://files.catbox.moe/lbo8ri.png" width="360">
+  <img src="https://files.catbox.moe/0jrnoj.webp" width="700">
 </div>
-<p align="top">
+<p align="wiwiw">
   <img src="https://komarev.com/ghpvc/?username=Oaffley&color=EEEAE7&label=episodes" alt="zangoose" />
 </p>
 
